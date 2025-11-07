@@ -6,6 +6,11 @@ import org.springframework.boot.test.context.SpringBootTest;
 @SpringBootTest
 class Test4ApplicationTests {
 
+public static void main (String[]args){ 
+int x=100;      
+  System.out.println();
+	SpringApplication.run(Test$Application.class,args);
+}
 	@Test
 	void contextLoads() {
 	}
